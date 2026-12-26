@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-200 -200 400 400">
+  <!-- Small, simplified version of emblem.svg for the header and browser tab -->
+  <circle r="198" fill="#e3132c"/>
+  <g transform="translate(-4 10) scale(1.02) rotate(-22) skewX(-14)">
+    <path d="M70-70H-30L-62-44V-28L-30 0H46L78 28V52L46 80H-96" fill="none" stroke="#0a0507" stroke-width="38"/>
+    <path d="M60-118H106L116-106V-34L106-22H60L50-34V-106Z" fill="#fff"/>
+  </g>
+</svg>

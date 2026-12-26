@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-210 -210 420 420">
+  <!-- The big S-hammer on the home page: the S is the handle, the head is its top end. -->
+  <defs>
+    <!-- The S is one line, drawn several times below at different thicknesses -->
+    <path id="s" d="M70-70H-30L-62-44V-28L-30 0H46L78 28V52L46 80H-96"/>
+
+    <linearGradient id="gloss" gradientUnits="userSpaceOnUse" x1="0" y1="-90" x2="0" y2="100">
+      <stop offset="0" stop-color="#4a121e"/>
+      <stop offset=".3" stop-color="#0d0407"/>
+      <stop offset=".47" stop-color="#050203"/>
+      <stop offset=".47" stop-color="#3d0c17"/>
+      <stop offset=".75" stop-color="#0d0407"/>
+      <stop offset="1" stop-color="#050203"/>
+    </linearGradient>
+    <linearGradient id="steel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff4f1"/>
+      <stop offset=".5" stop-color="#ffb3a8"/>
+      <stop offset=".5" stop-color="#8f0c20"/>
+      <stop offset="1" stop-color="#ff6a5e"/>
+    </linearGradient>
+  </defs>
+
+  <g transform="scale(1.12) rotate(-22) skewX(-14)" fill="none">
+    <use href="#s" stroke="#280008" stroke-opacity=".35" stroke-width="58"/> <!-- dark halo -->
+    <use href="#s" stroke="#ffb3a8" stroke-width="42"/>                      <!-- neon edge -->
+    <use href="#s" stroke="url(#gloss)" stroke-width="37"/>                  <!-- black body -->
+    <use href="#s" stroke="#ff5a5f" stroke-width="2.5"/>                     <!-- cut line -->
+
+    <g fill="url(#steel)" stroke="#1a0308" stroke-width="4" stroke-linejoin="round">
+      <path d="M-104 57H-90V103H-104Z"/>                                     <!-- handle end -->
+      <path d="M60-120H106L116-107V-33L106-20H60L50-33V-107Z"/>              <!-- hammer head -->
+      <path d="M50-98H116M50-42H116"/>
+    </g>
+  </g>
+</svg>
