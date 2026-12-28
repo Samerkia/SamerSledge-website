@@ -231,7 +231,8 @@ li::marker { color: var(--red); }
   grid-template-columns: 1fr 1fr;
   gap: 16px;
 }
-.screenshots a:first-child { grid-column: 1 / -1; }
+/* With an odd number of pictures, the first one goes full width so there is no gap */
+.screenshots a:first-child:nth-last-child(odd) { grid-column: 1 / -1; }
 .screenshots img {
   display: block;
   width: 100%;
