@@ -11,7 +11,7 @@ const PAGES = [
 const SOCIALS = [
   { name: "YouTube", link: "https://www.youtube.com/@samerkia" },
   { name: "GitHub", link: "https://github.com/Samerkia" },
-  // { name: "Instagram", link: "https://www.instagram.com/YOUR-NAME" },
+  { name: "Instagram", link: "https://www.instagram.com/samersledgedev" },
   // { name: "X", link: "https://x.com/YOUR-NAME" },
 ];
 
